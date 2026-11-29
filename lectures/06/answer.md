@@ -18,8 +18,6 @@ aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Using v
 
 <!-- 基礎・実装・発展のどれか1つに取り組めば完了です。 -->
 
-## 宿題
-
 - 取り組んだレベル：発展
 - やったこと：
   - Gemini CLI の MCP サーバー設定方法を公式ドキュメントで調べ、演習で使った app/mcp_servers.json と比較した。
